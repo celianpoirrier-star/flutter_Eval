@@ -1,0 +1,95 @@
+═══════════════════════════════════════════════════════════════
+🍕 LIENS DIRECTS VERS LES IMAGES - Pizzeria EPSI
+═══════════════════════════════════════════════════════════════
+
+Instructions :
+1. Cliquer sur chaque lien
+2. Télécharger l'image (bouton "Download")
+3. Renommer selon le nom indiqué
+4. Placer dans ce dossier (assets/images/menus/)
+
+═══════════════════════════════════════════════════════════════
+
+🍕 PIZZAS
+═══════════════════════════════════════════════════════════════
+
+1. Pizza Margherita → margherita.jpg
+   https://unsplash.com/s/photos/margherita-pizza
+   https://www.pexels.com/search/margherita%20pizza/
+
+2. Pizza Regina → regina.jpg
+   https://unsplash.com/s/photos/ham-mushroom-pizza
+   https://www.pexels.com/search/ham%20mushroom%20pizza/
+
+3. Pizza 4 Fromages → 4fromages.jpg
+   https://unsplash.com/s/photos/four-cheese-pizza
+   https://www.pexels.com/search/cheese%20pizza/
+
+4. Pizza Calzone → calzone.jpg
+   https://unsplash.com/s/photos/calzone
+   https://www.pexels.com/search/calzone/
+
+5. Pizza Végétarienne → vegetarienne.jpg
+   https://unsplash.com/s/photos/vegetarian-pizza
+   https://www.pexels.com/search/vegetarian%20pizza/
+
+═══════════════════════════════════════════════════════════════
+
+🥤 BOISSONS
+═══════════════════════════════════════════════════════════════
+
+6. Coca-Cola → coca.jpg
+   https://unsplash.com/s/photos/cola-bottle
+   https://www.pexels.com/search/cola/
+
+7. Orangina → orangina.jpg
+   https://unsplash.com/s/photos/orange-soda
+   https://www.pexels.com/search/orange%20drink/
+
+8. Perrier → perrier.jpg
+   https://unsplash.com/s/photos/sparkling-water
+   https://www.pexels.com/search/sparkling%20water/
+
+═══════════════════════════════════════════════════════════════
+
+🍰 DESSERTS
+═══════════════════════════════════════════════════════════════
+
+9. Tiramisu → tiramisu.jpg
+   https://unsplash.com/s/photos/tiramisu
+   https://www.pexels.com/search/tiramisu/
+
+10. Panna Cotta → pannacotta.jpg
+    https://unsplash.com/s/photos/panna-cotta
+    https://www.pexels.com/search/panna%20cotta/
+
+═══════════════════════════════════════════════════════════════
+
+⚠️ IMPORTANT :
+- Format recommandé : JPG
+- Taille optimale : 800x800 à 1200x1200 pixels
+- Poids : < 500 Ko par image
+- Toutes les images doivent être dans CE dossier
+
+═══════════════════════════════════════════════════════════════
+
+✅ CHECKLIST :
+[ ] margherita.jpg
+[ ] regina.jpg
+[ ] 4fromages.jpg
+[ ] calzone.jpg
+[ ] vegetarienne.jpg
+[ ] coca.jpg
+[ ] orangina.jpg
+[ ] perrier.jpg
+[ ] tiramisu.jpg
+[ ] pannacotta.jpg
+
+═══════════════════════════════════════════════════════════════
+
+Après avoir ajouté les images, exécuter :
+flutter pub get
+flutter run
+
+═══════════════════════════════════════════════════════════════
+
